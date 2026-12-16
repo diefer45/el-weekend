@@ -1,0 +1,15 @@
+{
+  "name": "Cevichería El Weekend · Carta",
+  "short_name": "El Weekend",
+  "description": "Carta de la cevichería El Weekend en Cajamarca.",
+  "lang": "es-PE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffc233",
+  "theme_color": "#ffc233",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
