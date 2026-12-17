@@ -123,8 +123,9 @@
   @keyframes shine{0%,60%{left:-60%}100%{left:130%}}
 
   /* ---------- Pie ---------- */
-  footer{background:var(--navy);color:#fff;text-align:center;padding:60px 0 calc(34px + env(safe-area-inset-bottom));position:relative;margin-top:40px}
-  footer .waves{top:-30px;bottom:auto;transform:rotate(180deg)}
+  footer{background:var(--navy);color:#fff;text-align:center;padding:34px 0 calc(34px + env(safe-area-inset-bottom));position:relative;margin-top:96px}
+  footer .waves{top:auto;bottom:calc(100% - 1px)}
+  footer .waves .layer.l2{margin-top:-38px}
   footer .d{font-size:1.25rem;color:var(--sun);margin-bottom:14px}
   footer p{font-weight:600;color:rgba(255,255,255,.85);margin-top:6px}
   footer a{text-decoration:none;border-bottom:2px solid var(--sky)}
@@ -337,7 +338,8 @@
 
 <footer>
   <div class="waves" aria-hidden="true">
-    <div class="layer"><svg viewBox="0 0 1200 80" preserveAspectRatio="none" height="40"><use href="#wave" fill="#0f4c8a"/></svg><svg viewBox="0 0 1200 80" preserveAspectRatio="none" height="40"><use href="#wave" fill="#0f4c8a"/></svg></div>
+    <div class="layer"><svg viewBox="0 0 1200 80" preserveAspectRatio="none" height="56"><use href="#wave" fill="#29a8e0"/></svg><svg viewBox="0 0 1200 80" preserveAspectRatio="none" height="56"><use href="#wave" fill="#29a8e0"/></svg></div>
+    <div class="layer l2"><svg viewBox="0 0 1200 80" preserveAspectRatio="none" height="56"><use href="#wave" fill="#0f4c8a"/></svg><svg viewBox="0 0 1200 80" preserveAspectRatio="none" height="56"><use href="#wave" fill="#0f4c8a"/></svg></div>
   </div>
   <div class="wrap">
     <div class="d">Todos los días son fin de semana</div>

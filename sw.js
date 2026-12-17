@@ -1,6 +1,6 @@
 // Guarda toda la carta en el teléfono en la primera visita; luego funciona sin internet.
 // Cuando cambies la carta, sube el número de VERSION para que los teléfonos bajen la nueva.
-const VERSION = "el-weekend-v2";
+const VERSION = "el-weekend-v3";
 const ARCHIVOS = [
   "./",
   "fonts/archivo-latin-1.woff2",
